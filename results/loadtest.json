@@ -1,0 +1,9 @@
+{
+  "model": "RollingZ",
+  "cells": 5000,
+  "kpis": 8,
+  "ticks": 500,
+  "cell_samples_per_sec": 1927629,
+  "tick_ms_p50": 2.59,
+  "tick_ms_p99": 2.69
+}

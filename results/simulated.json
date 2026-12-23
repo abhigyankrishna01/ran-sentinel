@@ -1,0 +1,317 @@
+{
+  "data": "simulated",
+  "seeds": 5,
+  "false_alert_budget": 0.2,
+  "fault_step_prevalence": 0.04845486111111111,
+  "summary": {
+    "Rolling z-score": {
+      "pr_auc": {
+        "mean": 0.5451255889516038,
+        "std": 0.025714693975107096
+      },
+      "event_recall": {
+        "mean": 0.5851416028780171,
+        "std": 0.050211593174869645
+      },
+      "false_alerts_per_cell_day": {
+        "mean": 0.14250000000000002,
+        "std": 0.050990195135927854
+      },
+      "median_delay_steps": {
+        "mean": 16.7,
+        "std": 1.32664991614216
+      },
+      "root_cause_top1": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "event_recall_unseen_cells": {
+        "mean": 0.5253968253968253,
+        "std": 0.08898258891422771
+      },
+      "n_faults": {
+        "mean": 79.2,
+        "std": 3.059411708155671
+      }
+    },
+    "Mahalanobis": {
+      "pr_auc": {
+        "mean": 0.5331661034331532,
+        "std": 0.026900542786260903
+      },
+      "event_recall": {
+        "mean": 0.5976447487281891,
+        "std": 0.05059015314472323
+      },
+      "false_alerts_per_cell_day": {
+        "mean": 0.15,
+        "std": 0.06846531968814577
+      },
+      "median_delay_steps": {
+        "mean": 16.7,
+        "std": 1.1661903789690602
+      },
+      "root_cause_top1": {
+        "mean": 0.9744897959183673,
+        "std": 0.01550326554432423
+      },
+      "event_recall_unseen_cells": {
+        "mean": 0.557997557997558,
+        "std": 0.07241430123154874
+      },
+      "n_faults": {
+        "mean": 79.2,
+        "std": 3.059411708155671
+      }
+    },
+    "Isolation Forest": {
+      "pr_auc": {
+        "mean": 0.2993079944584673,
+        "std": 0.03269194090149243
+      },
+      "event_recall": {
+        "mean": 0.19989587790614743,
+        "std": 0.041413090529572406
+      },
+      "false_alerts_per_cell_day": {
+        "mean": 0.14750000000000002,
+        "std": 0.048347699014534284
+      },
+      "median_delay_steps": {
+        "mean": 13.4,
+        "std": 3.2619012860600183
+      },
+      "root_cause_top1": null,
+      "event_recall_unseen_cells": {
+        "mean": 0.19787931366878736,
+        "std": 0.10966872670434774
+      },
+      "n_faults": {
+        "mean": 79.2,
+        "std": 3.059411708155671
+      }
+    },
+    "Autoencoder": {
+      "pr_auc": {
+        "mean": 0.388377809778028,
+        "std": 0.047422152406444866
+      },
+      "event_recall": {
+        "mean": 0.3489581768332303,
+        "std": 0.08071970214752866
+      },
+      "false_alerts_per_cell_day": {
+        "mean": 0.29000000000000004,
+        "std": 0.21395092895334666
+      },
+      "median_delay_steps": {
+        "mean": 15.0,
+        "std": 1.9748417658131499
+      },
+      "root_cause_top1": {
+        "mean": 0.9540534759358288,
+        "std": 0.02956097107497257
+      },
+      "event_recall_unseen_cells": {
+        "mean": 0.3287063813379603,
+        "std": 0.10292563453460643
+      },
+      "n_faults": {
+        "mean": 79.2,
+        "std": 3.059411708155671
+      }
+    }
+  },
+  "runs": [
+    {
+      "Rolling z-score": {
+        "pr_auc": 0.5406226481312948,
+        "event_recall": 0.5308641975308642,
+        "false_alerts_per_cell_day": 0.075,
+        "median_delay_steps": 19.0,
+        "root_cause_top1": 1.0,
+        "event_recall_unseen_cells": 0.5,
+        "n_faults": 81
+      },
+      "Mahalanobis": {
+        "pr_auc": 0.5240937025600042,
+        "event_recall": 0.5925925925925926,
+        "false_alerts_per_cell_day": 0.2,
+        "median_delay_steps": 18.5,
+        "root_cause_top1": 0.9583333333333334,
+        "event_recall_unseen_cells": 0.6153846153846154,
+        "n_faults": 81
+      },
+      "Isolation Forest": {
+        "pr_auc": 0.2955267152981932,
+        "event_recall": 0.2222222222222222,
+        "false_alerts_per_cell_day": 0.2375,
+        "median_delay_steps": 17.0,
+        "root_cause_top1": NaN,
+        "event_recall_unseen_cells": 0.3076923076923077,
+        "n_faults": 81
+      },
+      "Autoencoder": {
+        "pr_auc": 0.3704105450449686,
+        "event_recall": 0.30864197530864196,
+        "false_alerts_per_cell_day": 0.1625,
+        "median_delay_steps": 15.0,
+        "root_cause_top1": 0.96,
+        "event_recall_unseen_cells": 0.3076923076923077,
+        "n_faults": 81
+      }
+    },
+    {
+      "Rolling z-score": {
+        "pr_auc": 0.5555656881681077,
+        "event_recall": 0.618421052631579,
+        "false_alerts_per_cell_day": 0.175,
+        "median_delay_steps": 17.0,
+        "root_cause_top1": 1.0,
+        "event_recall_unseen_cells": 0.631578947368421,
+        "n_faults": 76
+      },
+      "Mahalanobis": {
+        "pr_auc": 0.5511614254602145,
+        "event_recall": 0.6447368421052632,
+        "false_alerts_per_cell_day": 0.1875,
+        "median_delay_steps": 17.0,
+        "root_cause_top1": 0.9795918367346939,
+        "event_recall_unseen_cells": 0.5789473684210527,
+        "n_faults": 76
+      },
+      "Isolation Forest": {
+        "pr_auc": 0.3053664557762632,
+        "event_recall": 0.14473684210526316,
+        "false_alerts_per_cell_day": 0.15,
+        "median_delay_steps": 16.0,
+        "root_cause_top1": NaN,
+        "event_recall_unseen_cells": 0.05263157894736842,
+        "n_faults": 76
+      },
+      "Autoencoder": {
+        "pr_auc": 0.4089140921609831,
+        "event_recall": 0.4473684210526316,
+        "false_alerts_per_cell_day": 0.7125,
+        "median_delay_steps": 18.5,
+        "root_cause_top1": 0.9411764705882353,
+        "event_recall_unseen_cells": 0.3684210526315789,
+        "n_faults": 76
+      }
+    },
+    {
+      "Rolling z-score": {
+        "pr_auc": 0.583237425103036,
+        "event_recall": 0.6666666666666666,
+        "false_alerts_per_cell_day": 0.175,
+        "median_delay_steps": 16.0,
+        "root_cause_top1": 1.0,
+        "event_recall_unseen_cells": 0.5714285714285714,
+        "n_faults": 75
+      },
+      "Mahalanobis": {
+        "pr_auc": 0.5738640331168411,
+        "event_recall": 0.6533333333333333,
+        "false_alerts_per_cell_day": 0.0875,
+        "median_delay_steps": 15.0,
+        "root_cause_top1": 1.0,
+        "event_recall_unseen_cells": 0.6190476190476191,
+        "n_faults": 75
+      },
+      "Isolation Forest": {
+        "pr_auc": 0.3552901888053675,
+        "event_recall": 0.26666666666666666,
+        "false_alerts_per_cell_day": 0.1,
+        "median_delay_steps": 15.0,
+        "root_cause_top1": NaN,
+        "event_recall_unseen_cells": 0.19047619047619047,
+        "n_faults": 75
+      },
+      "Autoencoder": {
+        "pr_auc": 0.44856614306880693,
+        "event_recall": 0.44,
+        "false_alerts_per_cell_day": 0.25,
+        "median_delay_steps": 15.0,
+        "root_cause_top1": 0.9090909090909091,
+        "event_recall_unseen_cells": 0.47619047619047616,
+        "n_faults": 75
+      }
+    },
+    {
+      "Rolling z-score": {
+        "pr_auc": 0.5036809182964409,
+        "event_recall": 0.5609756097560976,
+        "false_alerts_per_cell_day": 0.2,
+        "median_delay_steps": 16.5,
+        "root_cause_top1": 1.0,
+        "event_recall_unseen_cells": 0.3684210526315789,
+        "n_faults": 82
+      },
+      "Mahalanobis": {
+        "pr_auc": 0.49561558305681025,
+        "event_recall": 0.5121951219512195,
+        "false_alerts_per_cell_day": 0.05,
+        "median_delay_steps": 17.0,
+        "root_cause_top1": 0.9761904761904762,
+        "event_recall_unseen_cells": 0.42105263157894735,
+        "n_faults": 82
+      },
+      "Isolation Forest": {
+        "pr_auc": 0.2549840899600969,
+        "event_recall": 0.18292682926829268,
+        "false_alerts_per_cell_day": 0.1375,
+        "median_delay_steps": 9.0,
+        "root_cause_top1": NaN,
+        "event_recall_unseen_cells": 0.10526315789473684,
+        "n_faults": 82
+      },
+      "Autoencoder": {
+        "pr_auc": 0.3074619604615137,
+        "event_recall": 0.24390243902439024,
+        "false_alerts_per_cell_day": 0.1625,
+        "median_delay_steps": 12.5,
+        "root_cause_top1": 1.0,
+        "event_recall_unseen_cells": 0.15789473684210525,
+        "n_faults": 82
+      }
+    },
+    {
+      "Rolling z-score": {
+        "pr_auc": 0.5425212650591393,
+        "event_recall": 0.5487804878048781,
+        "false_alerts_per_cell_day": 0.0875,
+        "median_delay_steps": 15.0,
+        "root_cause_top1": 1.0,
+        "event_recall_unseen_cells": 0.5555555555555556,
+        "n_faults": 82
+      },
+      "Mahalanobis": {
+        "pr_auc": 0.5210957729718956,
+        "event_recall": 0.5853658536585366,
+        "false_alerts_per_cell_day": 0.225,
+        "median_delay_steps": 16.0,
+        "root_cause_top1": 0.9583333333333334,
+        "event_recall_unseen_cells": 0.5555555555555556,
+        "n_faults": 82
+      },
+      "Isolation Forest": {
+        "pr_auc": 0.2853725224524155,
+        "event_recall": 0.18292682926829268,
+        "false_alerts_per_cell_day": 0.1125,
+        "median_delay_steps": 10.0,
+        "root_cause_top1": NaN,
+        "event_recall_unseen_cells": 0.3333333333333333,
+        "n_faults": 82
+      },
+      "Autoencoder": {
+        "pr_auc": 0.40653630815386776,
+        "event_recall": 0.3048780487804878,
+        "false_alerts_per_cell_day": 0.1625,
+        "median_delay_steps": 14.0,
+        "root_cause_top1": 0.96,
+        "event_recall_unseen_cells": 0.3333333333333333,
+        "n_faults": 82
+      }
+    }
+  ]
+}
